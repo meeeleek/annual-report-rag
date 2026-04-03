@@ -1,0 +1,18 @@
+# Virtual environment — your colleague will create their own
+venv/
+**/venv/
+
+# Python cache — auto-generated, not needed
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code personal settings
+.vscode/
+
+# Environment variables
+.env

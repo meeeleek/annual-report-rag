@@ -1,0 +1,11 @@
+pdfplumber
+requests
+beautifulsoup4
+langchain-text-splitters
+langchain-experimental
+langchain-community
+sentence-transformers
+chromadb
+python-dotenv
+tqdm
+pandas
